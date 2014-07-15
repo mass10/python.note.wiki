@@ -4,13 +4,7 @@
 
 ##メモ
 
-import ldap と書いて動くためには python-ldap というパッケージが必要だが
-
-```
-# easy_install python-ldap
-```
-
-でコケる場合がある。このときは openldap の関連ヘッダーが無いので
+import ldap と書いて動くためには python-ldap というパッケージが必要だが `# easy_install python-ldap` でコケる場合がある。このときは openldap の関連ヘッダーが無いので
 
 ```
 # yum install openldap-devel
