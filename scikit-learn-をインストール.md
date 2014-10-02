@@ -1,4 +1,3 @@
-
 ```
 yum install gcc gcc-c++
 yum install python python-devel
